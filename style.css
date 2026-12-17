@@ -34,7 +34,6 @@ small { color: var(--muted); }
 .plus { position: relative; width: 13px; height: 13px; flex: 0 0 auto; }
 .plus::before, .plus::after { position: absolute; content: ""; background: currentcolor; inset: 6px 1px auto; height: 1px; }
 .plus::after { transform: rotate(90deg); }
-details[open] > .project { padding-left: 8px; }
 .project[open] > summary .plus::after { display: none; }
 summary:hover { color: var(--accent); }
 .detail { padding: 0px 0px 18px; color: var(--muted); font-size: 14px; }
@@ -57,7 +56,6 @@ footer { margin-top: 50px; border-top: 1px solid var(--rule); padding-top: 18px;
 .profile-notes a:hover { text-decoration-color: currentcolor; }
 .after-hours section h2 { display: flex; align-items: baseline; gap: 0.45em; }
 .after-hours section h2::before { content: "#" / ""; font: 17px var(--mono); color: var(--muted); }
-.after-hours #projects { max-width: 770px; }
 .after-hours .project summary { display: grid; grid-template-columns: minmax(0, 1fr) 14px; align-items: baseline; column-gap: 8px; }
 .after-hours .project strong { font: 600 15px var(--mono); }
 .after-hours .project small { display: inline; font-size: 14px; }
@@ -95,7 +93,6 @@ section { margin-top: 31px; }
 .after-hours .nightcover h1 { font-size: clamp(68px, 7.4vw, 100px); line-height: 0.92; letter-spacing: -0.06em; margin: 0px 0px 24px; }
 .after-hours .profile-notes { font: 16px/1.5 var(--sans); max-width: 56ch; }
 .after-hours .profile-notes li + li { margin-top: 6px; }
-.after-hours .work-spread { max-width: 770px; }
 .after-hours .personal-spread { display: grid; grid-template-columns: minmax(0px, 1.15fr) minmax(0px, 1fr); column-gap: clamp(32px, 5vw, 64px); }
 .after-hours section { margin-top: 32px; min-width: 0px; }
 .after-hours .section-heading { min-height: 58px; margin: 0px 0px 10px; display: flex; align-items: center; }
@@ -117,7 +114,7 @@ section { margin-top: 31px; }
 .after-hours footer { margin-top: 40px; }
 @media (max-width: 800px) {
 .after-hours .personal-spread { grid-template-columns: minmax(0px, 1fr); }
-.after-hours .section-heading, .after-hours #contact .section-heading { min-height: 0px; }
+.after-hours .section-heading, .after-hours #about .section-heading, .after-hours #contact .section-heading { min-height: 0px; }
 .after-hours .ascii-vignette { font-size: 5.5px; line-height: 0.9; }
 .after-hours .section-heading { align-items: end; }
 }
@@ -137,3 +134,13 @@ section { margin-top: 31px; }
 .employment-line { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .employment-line small { flex: 0 0 auto; }
 .after-hours .role-title { font: 14px/1.45 var(--sans); color: var(--muted); }
+
+
+/* Keep the labels compact while giving standalone links room to tap. */
+nav a, .brand, footer a, .contacts a, .detail a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.contacts { flex-wrap: wrap; row-gap: 0; }
+.contacts a, .detail a { margin-top: 2px; }
