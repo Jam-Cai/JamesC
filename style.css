@@ -98,13 +98,13 @@ section { margin-top: 31px; }
 .after-hours .work-spread { max-width: 770px; }
 .after-hours .personal-spread { display: grid; grid-template-columns: minmax(0px, 1.15fr) minmax(0px, 1fr); column-gap: clamp(32px, 5vw, 64px); }
 .after-hours section { margin-top: 32px; min-width: 0px; }
-.after-hours .section-heading, .after-hours #about > h2 { min-height: 58px; margin: 0px 0px 10px; display: flex; align-items: center; }
+.after-hours .section-heading { min-height: 58px; margin: 0px 0px 10px; display: flex; align-items: center; }
 .after-hours .section-heading { justify-content: space-between; gap: 10px; }
 .after-hours section h2 { font: 400 clamp(27px,3vw,34px)/1.12 var(--serif); letter-spacing: -0.04em; gap: 8px; }
 .after-hours section h2::before { font-size: 14px; }
 .after-hours .ascii-vignette { margin: 0px; color: var(--ink); font: 6px / 0.92 Menlo, Consolas, monospace; letter-spacing: 0px; white-space: pre; user-select: none; }
 .after-hours .section-heading { min-height: 84px; }
-.after-hours #about > h2, .after-hours #contact .section-heading { min-height: 64px; }
+.after-hours #about .section-heading, .after-hours #contact .section-heading { min-height: 64px; }
 .after-hours .project summary, .after-hours .job { padding: 14px 0px; }
 .after-hours .project strong, .after-hours .job strong { font: 600 15px/1.45 var(--sans); letter-spacing: -0.015em; }
 .after-hours .project small { font: 14px/1.45 var(--sans); }
@@ -117,7 +117,7 @@ section { margin-top: 31px; }
 .after-hours footer { margin-top: 40px; }
 @media (max-width: 800px) {
 .after-hours .personal-spread { grid-template-columns: minmax(0px, 1fr); }
-.after-hours .section-heading, .after-hours #about > h2, .after-hours #contact .section-heading { min-height: 0px; }
+.after-hours .section-heading, .after-hours #contact .section-heading { min-height: 0px; }
 .after-hours .ascii-vignette { font-size: 5.5px; line-height: 0.9; }
 .after-hours .section-heading { align-items: end; }
 }
